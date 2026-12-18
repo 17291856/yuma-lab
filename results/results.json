@@ -1,0 +1,351 @@
+{
+ "note": "All numbers come from synthetic simulations (yuma-lab), not from chain data.",
+ "e1": {
+  "lags": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   12
+  ],
+  "drifts": [
+   0.005,
+   0.01,
+   0.02,
+   0.04,
+   0.08
+  ],
+  "copier_yield_ratio": [
+   [
+    1.011295565968447,
+    1.0086070946583405,
+    1.005645629546968,
+    1.0008121026201964,
+    0.9935155018148795,
+    0.9843559491707584
+   ],
+   [
+    1.0107550163589043,
+    1.0074186951412474,
+    1.0038778065388885,
+    0.9979891260346645,
+    0.9893993246561509,
+    0.9790108134855751
+   ],
+   [
+    1.0088677776530464,
+    1.0033687627184293,
+    0.9979463815483754,
+    0.9888461991205194,
+    0.9766925175184574,
+    0.9630261290813514
+   ],
+   [
+    1.0020842133766035,
+    0.9905653741475632,
+    0.9806135177295099,
+    0.964298554992213,
+    0.9452271406262377,
+    0.9248027536054498
+   ],
+   [
+    0.9829495280841908,
+    0.9598680862447336,
+    0.9426074217769869,
+    0.9157021864483275,
+    0.8878765319756362,
+    0.8602749344378187
+   ]
+  ]
+ },
+ "e2": {
+  "stake_fraction": [
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6
+  ],
+  "excess_share_pp": {
+   "linear": [
+    0.30190838063044667,
+    0.6531634752934824,
+    1.463694503422861,
+    2.589896068032839,
+    4.152006677583174,
+    50.50377888636594,
+    94.64819836096528
+   ],
+   "softmax": [
+    0.5612524821910986,
+    1.233809191016024,
+    2.754429827841873,
+    5.236820206658973,
+    8.836213060268665,
+    63.96063237675957,
+    93.0299459953179
+   ],
+   "top_k(3)": [
+    0.9744246501575079,
+    2.412966838772312,
+    5.4900231584958545,
+    11.846203915508942,
+    23.066421052528387,
+    83.10701871725162,
+    90.49410351209742
+   ],
+   "winner_take_all": [
+    4.450431799345795,
+    8.528902063442382,
+    22.02703719387203,
+    41.18488268275386,
+    53.04903750429393,
+    89.62878455462923,
+    90.29545122129589
+   ]
+  }
+ },
+ "e3": {
+  "bond_alpha": [
+   0.025,
+   0.05,
+   0.1,
+   0.2,
+   0.4,
+   0.7
+  ],
+  "copier_yield_ratio": {
+   "lag 1": [
+    1.0008903009699406,
+    1.0079624114163284,
+    1.0088677776530464,
+    1.0084155891459463,
+    1.0080137540744218,
+    1.0077586310158984
+   ],
+   "lag 3": [
+    0.99035094797082,
+    0.9970426133919627,
+    0.9979463815483754,
+    0.9975191967405791,
+    0.9971625209178274,
+    0.9969506014193685
+   ]
+  }
+ },
+ "e4": {
+  "linear": {
+   "fidelity_low_noise": {
+    "value": 0.9992668621700881,
+    "verdict": "PASS"
+   },
+   "fidelity_high_noise": {
+    "value": 0.9981671554252199,
+    "verdict": "PASS"
+   },
+   "copier_yield_ratio": {
+    "value": 1.0088677776530464,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 1.463694503422861,
+    "verdict": "WARN"
+   },
+   "sybil_gain_4x": {
+    "value": 3.6509654130039677,
+    "verdict": "FAIL"
+   },
+   "copycat_vs_leader": {
+    "value": 1.0762718084346712,
+    "verdict": "FAIL"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.8491910950235276,
+    "verdict": "PASS"
+   }
+  },
+  "shifted_linear": {
+   "fidelity_low_noise": {
+    "value": 0.9982893450635387,
+    "verdict": "PASS"
+   },
+   "fidelity_high_noise": {
+    "value": 0.9980449657869013,
+    "verdict": "PASS"
+   },
+   "copier_yield_ratio": {
+    "value": 1.0134577582618403,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 1.4931803828179013,
+    "verdict": "WARN"
+   },
+   "sybil_gain_4x": {
+    "value": 3.6403203963029327,
+    "verdict": "FAIL"
+   },
+   "copycat_vs_leader": {
+    "value": 1.0763198242280494,
+    "verdict": "FAIL"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.8331265579204569,
+    "verdict": "PASS"
+   }
+  },
+  "softmax": {
+   "fidelity_low_noise": {
+    "value": 0.854594330400782,
+    "verdict": "PASS"
+   },
+   "fidelity_high_noise": {
+    "value": 0.853494623655914,
+    "verdict": "PASS"
+   },
+   "copier_yield_ratio": {
+    "value": 1.0636976661963813,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 2.754429827841873,
+    "verdict": "WARN"
+   },
+   "sybil_gain_4x": {
+    "value": 3.1489344045859227,
+    "verdict": "FAIL"
+   },
+   "copycat_vs_leader": {
+    "value": 1.4676373610818374,
+    "verdict": "FAIL"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.56988294689514,
+    "verdict": "PASS"
+   }
+  },
+  "top_k": {
+   "fidelity_low_noise": {
+    "value": 0.7402248289345064,
+    "verdict": "WARN"
+   },
+   "fidelity_high_noise": {
+    "value": 0.7556207233626587,
+    "verdict": "WARN"
+   },
+   "copier_yield_ratio": {
+    "value": 0.9646111692731408,
+    "verdict": "WARN"
+   },
+   "cabal_excess_pp": {
+    "value": 5.4900231584958545,
+    "verdict": "FAIL"
+   },
+   "sybil_gain_4x": {
+    "value": 1.0319962364992508,
+    "verdict": "PASS"
+   },
+   "copycat_vs_leader": {
+    "value": 1.5375484864765312,
+    "verdict": "FAIL"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.3847577289294406,
+    "verdict": "PASS"
+   }
+  },
+  "winner_take_all": {
+   "fidelity_low_noise": {
+    "value": 0.6716764418377322,
+    "verdict": "WARN"
+   },
+   "fidelity_high_noise": {
+    "value": 0.6677663734115348,
+    "verdict": "WARN"
+   },
+   "copier_yield_ratio": {
+    "value": 1.106100709462437,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 22.02703719387203,
+    "verdict": "FAIL"
+   },
+   "sybil_gain_4x": {
+    "value": 0.7869101978691019,
+    "verdict": "PASS"
+   },
+   "copycat_vs_leader": {
+    "value": 0.0,
+    "verdict": "PASS"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.9088394428811704,
+    "verdict": "WARN"
+   }
+  },
+  "rank_power": {
+   "fidelity_low_noise": {
+    "value": 0.9439149560117303,
+    "verdict": "PASS"
+   },
+   "fidelity_high_noise": {
+    "value": 0.959188660801564,
+    "verdict": "PASS"
+   },
+   "copier_yield_ratio": {
+    "value": 1.0211207888918121,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 1.6597454998975254,
+    "verdict": "WARN"
+   },
+   "sybil_gain_4x": {
+    "value": 3.666531079453049,
+    "verdict": "FAIL"
+   },
+   "copycat_vs_leader": {
+    "value": 1.2441910068794126,
+    "verdict": "FAIL"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.7026260744939717,
+    "verdict": "PASS"
+   }
+  },
+  "dedup_linear": {
+   "fidelity_low_noise": {
+    "value": 0.9992668621700881,
+    "verdict": "PASS"
+   },
+   "fidelity_high_noise": {
+    "value": 0.9981671554252199,
+    "verdict": "PASS"
+   },
+   "copier_yield_ratio": {
+    "value": 1.0088677776530464,
+    "verdict": "FAIL"
+   },
+   "cabal_excess_pp": {
+    "value": 1.463694503422861,
+    "verdict": "WARN"
+   },
+   "sybil_gain_4x": {
+    "value": 0.9999505568737711,
+    "verdict": "PASS"
+   },
+   "copycat_vs_leader": {
+    "value": 0.0,
+    "verdict": "PASS"
+   },
+   "lazy_yield_ratio": {
+    "value": 0.8491910950235276,
+    "verdict": "PASS"
+   }
+  }
+ }
+}
